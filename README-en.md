@@ -31,7 +31,7 @@ Select text to use formatting and AI actions, then view the result in a panel be
 
 ## Download
 
-Download the latest `NoteMark-v*-macOS.zip` from [Releases](https://github.com/XingHehy/NoteMark.app/releases), unzip it, and move `NoteMark.app` to Applications. Requires macOS 14 or later.
+Download the latest `NoteMark-v*-macOS.zip` from [Releases](https://github.com/XingHehy/NoteMark.app/releases), unzip it, and move `NoteMark.app` to Applications. The Universal package supports Apple silicon and Intel Macs running macOS 14 or later.
 
 On first use, grant NoteMark access in **System Settings → Privacy & Security → Accessibility**. Quick search and opening notes may also prompt for Automation permission.
 
