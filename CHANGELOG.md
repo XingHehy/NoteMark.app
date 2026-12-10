@@ -2,7 +2,7 @@
 
 ## v0.1.5 · 2026-12-11
 
-- macOS 安装包改为 Universal，同时支持 Apple 芯片和 Intel 芯片，最低系统版本为 macOS 14。
+- 从 v0.1.5 起，macOS 安装包采用 Universal 架构，同时支持 Apple 芯片和 Intel 芯片，最低系统版本为 macOS 14。
 
 ## v0.1.4 · 2026-12-07
 
