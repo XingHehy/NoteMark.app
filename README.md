@@ -31,7 +31,7 @@ NoteMark 是 macOS 菜单栏应用，直接增强 Apple 备忘录的原生编辑
 
 ## 下载
 
-前往 [Releases](https://github.com/XingHehy/NoteMark.app/releases) 下载最新的 `NoteMark-v*-macOS.zip`，解压后将 `NoteMark.app` 移到“应用程序”。从 v0.1.5 起，macOS 安装包采用 Universal 架构，支持 Apple 芯片和 Intel 芯片，需要 macOS 14 或更新版本。
+前往 [Releases](https://github.com/XingHehy/NoteMark.app/releases) 下载最新的 `NoteMark-v*-macOS.zip`，解压后将 `NoteMark.app` 移到“应用程序”。从 v0.1.5 起，macOS 安装包采用 Universal 架构，支持 Apple Silicon 与 Intel 芯片，需要 macOS 14 或更新版本。
 
 首次使用需要在 **系统设置 → 隐私与安全性 → 辅助功能** 中允许 NoteMark。快速搜索和打开备忘录时，系统还会请求“自动化”权限。
 
